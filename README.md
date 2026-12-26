@@ -40,11 +40,11 @@ Run from uap-cpp directory:
 ##### benchmark
 Run from build directory:
 
-    make bench
+    make uap-bench
 
 Run from uap-cpp directory:
 
-    time ./build/UaParserBench uap-core/regexes.yaml benchmarks/useragents.txt 1000
+    time ./build/uap-bench uap-core/regexes.yaml benchmarks/useragents.txt 1000
 
 ### Windows
 
